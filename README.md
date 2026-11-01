@@ -1,4 +1,4 @@
-# The Bureau of Economic Analysis (the-bureau-of-economic-analysis)
+# The Bureau of Economic Analysis
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,67 +66,164 @@
 
 The Bureau of Economic Analysis (BEA) is an agency within the U.S. Department of Commerce that provides economic data to policymakers, businesses, and the general public. The BEA collects and analyzes a wide range of economic indicators, including gross domestic product (GDP), personal income, and trade data. Through its reports and analysis, the BEA helps inform decision-making at all levels of government and helps businesses and individuals understand the state of the economy. The BEA Data API provides programmatic access to all published economic statistics including NIPA, regional data, international accounts, and industry-level data.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/the-bureau-of-economic-analysis/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/the-bureau-of-economic-analysis/refs/heads/main/apis.yml)
+**Areas:** Economics · Federal Government · GDP · National Accounts · Open Data · Statistics
 
-## Scope
+## The Bureau of Economic Analysis on APIs.io
 
-- **Position:** Consuming
-- **Access:** 3rd-Party
+Everything profiled for The Bureau of Economic Analysis is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/the-bureau-of-economic-analysis/](https://apis.io/providers/the-bureau-of-economic-analysis/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (5)
 
-- Economics
-- Federal Government
-- GDP
-- National Accounts
-- Open Data
-- Statistics
+- [The Bureau of Economic Analysis Industry API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-industry-api/) — GDP by industry, input-output accounts, and sector-level data.
+- [The Bureau of Economic Analysis International API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-international-api/) — International transactions, investment position, and multinational enterprise data.
+- [The Bureau of Economic Analysis Metadata API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-metadata-api/) — Methods for discovering available datasets, parameters, and valid values.
+- [The Bureau of Economic Analysis National Accounts API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-national-accounts-api/) — National Income and Product Accounts, Fixed Assets, and related national economic statistics.
+- [The Bureau of Economic Analysis Regional API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-regional-api/) — State, metropolitan area, and county level economic data.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2024-11-14
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### The Bureau of Economic Analysis API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-The Bureau of Economic Analysis (BEA) Data API provides programmatic access to BEA published economic statistics. Methods include retrieving statistical data and metadata from datasets covering National Income and Product Accounts (NIPA), GDP by Industry, Regional economic data by state and metro area, International Transactions Accounts (ITA), International Investment Position (IIP), Fixed Assets, Input-Output tables, Multinational Enterprises (MNE), and International Services Trade. Data is available in JSON or XML formats and requires a free API key.
+- [The Bureau Of Economic Analysis Agentic Access](https://apis.io/agentic-access/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-agentic-access/)
 
-- **Human URL:** [https://www.bea.gov/resources/for-developers](https://www.bea.gov/resources/for-developers)
-- **Base URL:** `https://apps.bea.gov/api/data`
+#### JSON Schema (2)
 
-#### Tags
+The data models the API reads and writes.
 
-- Economics
-- Federal Government
-- GDP
-- National Accounts
-- Statistics
+- [BEA Data Point](https://apis.io/schemas/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-data-point/)
+- [BEA Dataset](https://apis.io/schemas/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-dataset/)
 
-#### Properties
+#### JSON Structure (1)
 
-- [Documentation](https://www.bea.gov/resources/for-developers)
-- [Sign Up](https://apps.bea.gov/api/signup/)
-- [Getting Started](https://apps.bea.gov/api/_pdf/bea_web_service_api_user_guide.pdf)
-- [OpenAPI](https://apps.bea.gov/API/docs/index.htm) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/the-bureau-of-economic-analysis/refs/heads/main/openapi/the-bureau-of-economic-analysis-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/the-bureau-of-economic-analysis.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/the-bureau-of-economic-analysis.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Data models expressed in JSON Structure.
 
-## Common Properties
+- [The Bureau Of Economic Analysis Data Response Structure](https://apis.io/json-structure/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-data-response-structure/)
 
-- [LinkedIn](https://www.linkedin.com/company/bureau-of-economic-analysis)
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [The Bureau Of Economic Analysis Context](https://apis.io/jsonld/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Bureau of Economic Analysis Vocabulary](https://apis.io/vocabularies/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-vocabulary/)
+
+#### Examples (3)
+
+Example requests and responses.
+
+- [The Bureau Of Economic Analysis Getdatasetlist Example](https://apis.io/examples/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getDatasetList-example/)
+- [The Bureau Of Economic Analysis Getnipadata Example](https://apis.io/examples/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getNIPAData-example/)
+- [The Bureau Of Economic Analysis Getregionaldata Example](https://apis.io/examples/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getRegionalData-example/)
+
+#### Collections (6)
+
+Postman and Open Collection request collections.
+
+- [Bureau of Economic Analysis API](https://apis.io/collections/the-bureau-of-economic-analysis/open-the-bureau-of-economic-analysis/)
+- [Bureau of Economic Analysis Industry API](https://apis.io/collections/the-bureau-of-economic-analysis/open-the-bureau-of-economic-analysis-industry-api/)
+- [Bureau of Economic Analysis Industry International API](https://apis.io/collections/the-bureau-of-economic-analysis/open-the-bureau-of-economic-analysis-international-api/)
+- [Bureau of Economic Analysis Industry Metadata API](https://apis.io/collections/the-bureau-of-economic-analysis/open-the-bureau-of-economic-analysis-metadata-api/)
+- [Bureau of Economic Analysis Industry National Accounts API](https://apis.io/collections/the-bureau-of-economic-analysis/open-the-bureau-of-economic-analysis-national-accounts-api/)
+- [Bureau of Economic Analysis Industry Regional API](https://apis.io/collections/the-bureau-of-economic-analysis/open-the-bureau-of-economic-analysis-regional-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [The Bureau of Economic Analysis — jsonschema rules](https://apis.io/rules/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-jsonschema-spectral-rules/)
+- [The Bureau of Economic Analysis API Rules](https://apis.io/rules/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [The Bureau Of Economic Analysis Authentication](https://apis.io/security/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-authentication/)
+- [The Bureau Of Economic Analysis Domain Security](https://apis.io/security/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [The Bureau Of Economic Analysis Plans Pricing](https://apis.io/plans/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [The Bureau Of Economic Analysis Rate Limits](https://apis.io/rate-limits/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [The Bureau Of Economic Analysis Finops](https://apis.io/finops/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.bea.gov/)
 - [Documentation](https://www.bea.gov/resources/for-developers)
-- [Sign Up](https://apps.bea.gov/api/signup/)
-- [Getting Started](https://apps.bea.gov/api/_pdf/bea_web_service_api_user_guide.pdf)
-- [GitHub Organization](https://github.com/us-bea)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/the-bureau-of-economic-analysis/refs/heads/main/openapi/the-bureau-of-economic-analysis-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Interactive Data](https://apps.bea.gov/itable)
-- [R S S](https://apps.bea.gov/rss/rss.xml)
+- [Getting started](https://apps.bea.gov/api/_pdf/bea_web_service_api_user_guide.pdf)
+- [GitHub](https://github.com/us-bea)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 35.0** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 56.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 21.1 |
+
+**Agent readiness 26.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 16.7** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/the-bureau-of-economic-analysis/](https://apis.io/providers/the-bureau-of-economic-analysis/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for The Bureau of Economic Analysis: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/the-bureau-of-economic-analysis/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
