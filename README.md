@@ -72,13 +72,18 @@ The Bureau of Economic Analysis (BEA) is an agency within the U.S. Department of
 
 Everything profiled for The Bureau of Economic Analysis is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/the-bureau-of-economic-analysis/](https://apis.io/providers/the-bureau-of-economic-analysis/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (10)
 
 - [The Bureau of Economic Analysis Industry API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-industry-api/) — GDP by industry, input-output accounts, and sector-level data.
 - [The Bureau of Economic Analysis International API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-international-api/) — International transactions, investment position, and multinational enterprise data.
 - [The Bureau of Economic Analysis Metadata API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-metadata-api/) — Methods for discovering available datasets, parameters, and valid values.
 - [The Bureau of Economic Analysis National Accounts API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-national-accounts-api/) — National Income and Product Accounts, Fixed Assets, and related national economic statistics.
 - [The Bureau of Economic Analysis Regional API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-regional-api/) — State, metropolitan area, and county level economic data.
+- [The Bureau of Economic Analysis Get Data API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getdata-api/) — The GetData API from The Bureau of Economic Analysis, for getdata.
+- [The Bureau of Economic Analysis Get Dataset List API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getdatasetlist-api/) — The GetDatasetList API from The Bureau of Economic Analysis, for getdatasetlist.
+- [The Bureau of Economic Analysis Get Parameter List API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getparameterlist-api/) — The GetParameterList API from The Bureau of Economic Analysis, for getparameterlist.
+- [The Bureau of Economic Analysis Get Parameter Values API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getparametervalues-api/) — The GetParameterValues API from The Bureau of Economic Analysis, for getparametervalues.
+- [The Bureau of Economic Analysis Get Parameter Values Filtered API](https://apis.io/apis/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getparametervaluesfiltered-api/) — The GetParameterValuesFiltered API from The Bureau of Economic Analysis, for getparametervaluesfiltered.
 
 ### Published properties
 
@@ -88,20 +93,24 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [The Bureau Of Economic Analysis Agentic Access](https://apis.io/agentic-access/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-agentic-access/)
+- [The Bureau of Economic Analysis Agentic Access](https://apis.io/agentic-access/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (6)
 
 The data models the API reads and writes.
 
 - [BEA Data Point](https://apis.io/schemas/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-data-point/)
+- [DataResponse](https://apis.io/schemas/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-data-response/)
 - [BEA Dataset](https://apis.io/schemas/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-dataset/)
+- [DatasetListResponse](https://apis.io/schemas/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-dataset-list-response/)
+- [ParameterListResponse](https://apis.io/schemas/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-parameter-list-response/)
+- [ParameterValuesResponse](https://apis.io/schemas/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-parameter-values-response/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [The Bureau Of Economic Analysis Data Response Structure](https://apis.io/json-structure/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-data-response-structure/)
+- [The Bureau of Economic Analysis Data Response Structure](https://apis.io/json-structure/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-data-response-structure/)
 
 #### JSON-LD (1)
 
@@ -119,9 +128,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [The Bureau Of Economic Analysis Getdatasetlist Example](https://apis.io/examples/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getDatasetList-example/)
-- [The Bureau Of Economic Analysis Getnipadata Example](https://apis.io/examples/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getNIPAData-example/)
-- [The Bureau Of Economic Analysis Getregionaldata Example](https://apis.io/examples/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getRegionalData-example/)
+- [The Bureau of Economic Analysis Getdatasetlist Example](https://apis.io/examples/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getDatasetList-example/)
+- [The Bureau of Economic Analysis Getnipadata Example](https://apis.io/examples/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getNIPAData-example/)
+- [The Bureau of Economic Analysis Getregionaldata Example](https://apis.io/examples/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-getRegionalData-example/)
 
 #### Collections (6)
 
@@ -145,26 +154,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [The Bureau Of Economic Analysis Authentication](https://apis.io/security/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-authentication/)
-- [The Bureau Of Economic Analysis Domain Security](https://apis.io/security/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-domain-security/)
+- [The Bureau of Economic Analysis Authentication](https://apis.io/security/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-authentication/)
+- [The Bureau of Economic Analysis Domain Security](https://apis.io/security/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [The Bureau Of Economic Analysis Plans Pricing](https://apis.io/plans/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-plans-pricing/)
+- [The Bureau of Economic Analysis Plans Pricing](https://apis.io/plans/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [The Bureau Of Economic Analysis Rate Limits](https://apis.io/rate-limits/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-rate-limits/)
+- [The Bureau of Economic Analysis Rate Limits](https://apis.io/rate-limits/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [The Bureau Of Economic Analysis Finops](https://apis.io/finops/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-finops/)
+- [The Bureau of Economic Analysis Finops](https://apis.io/finops/the-bureau-of-economic-analysis/the-bureau-of-economic-analysis-finops/)
 
 ## Where to find this API
 
@@ -173,22 +182,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.bea.gov/)
 - [Documentation](https://www.bea.gov/resources/for-developers)
 - [Getting started](https://apps.bea.gov/api/_pdf/bea_web_service_api_user_guide.pdf)
+- [API reference](https://apps.bea.gov/API/swagger/index.htm)
+- [Sign up](https://apps.bea.gov/API/signup/)
+- [Support](https://www.bea.gov/help)
+- [Blog](https://www.bea.gov/news/blog)
+- [Terms of service](https://www.bea.gov/help/glossary/terms-trade)
+- [Privacy policy](https://www.bea.gov/privacy)
 - [GitHub](https://github.com/us-bea)
+- [Status](https://apps.bea.gov/status/)
 
 ## API Evangelist rating
 
-**Kin Score 35.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 56.2 |
+| Contract quality | 61.2 |
 | Contract governance | 13.6 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 26.6** — agent-aware
+**Agent readiness 27.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -211,8 +227,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Government & Public Sector
+**Regulatory alignment 10.8** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/the-bureau-of-economic-analysis/](https://apis.io/providers/the-bureau-of-economic-analysis/).
 
